@@ -1,0 +1,15 @@
+{
+  "name": "agent-tools",
+  "description": "Skills, agents, and tools for agentic development",
+  "owner": {
+    "name": "d-demchenko",
+    "url": "https://github.com/d-demchenko"
+  },
+  "plugins": [
+    {
+      "name": "agent-tools",
+      "source": "./",
+      "description": "Skills, agents, and tools for agentic development"
+    }
+  ]
+}

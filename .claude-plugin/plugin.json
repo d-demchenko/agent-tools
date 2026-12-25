@@ -1,0 +1,9 @@
+{
+  "name": "agent-tools",
+  "description": "Skills, agents, and tools for agentic development",
+  "author": {
+    "name": "d-demchenko",
+    "url": "https://github.com/d-demchenko"
+  },
+  "repository": "https://github.com/d-demchenko/agent-tools"
+}
